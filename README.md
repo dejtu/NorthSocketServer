@@ -1,11 +1,12 @@
+WebSocket relay server for Project North drawing app.
+
 To install dependencies:
 ```sh
 bun install
 ```
 
-To run:
+To run in dev:
 ```sh
 bun run dev
 ```
-
-open http://localhost:3000
+WebSocket server is running on: ws://localhost:3000
